@@ -22,5 +22,5 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     path('',views.home,name='home'),
     
-    path('todos/',include('todos.urls'))
+    path('todos/',include('todos.urls')),
 ]
